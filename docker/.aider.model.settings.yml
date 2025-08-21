@@ -1,0 +1,6 @@
+- name: hosted_vllm/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B
+  extra_params:
+    temperature: 0
+- name: hosted_vllm/Qwen/Qwen3-32B-AWQ
+  extra_params:
+    temperature: 0

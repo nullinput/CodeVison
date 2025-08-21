@@ -1,0 +1,18 @@
+ {
+   "data": {
+     "zhName": "时间选择器组件",
+     "events": [
+       {
+         "name": "@submit.prevent",
+         "zhName": "提交事件",
+         "description": "处理时间选择器的提交操作",
+         "methodName": "setMatchComsValue",
+         "methodZhName": "设置匹配组件值",
+         "componentName": "self",
+         "componentImportPath": "self"
+       }
+     ]
+   },
+   "extraFlag": "<END_CHAT>",
+   "extraFile": []
+ }

@@ -1,0 +1,18 @@
+server:
+  port: 9090
+  servlet:
+    context-path: /psot
+spring:
+  profiles:
+    active: test
+  application:
+    name: psot
+  dictionary:
+    translate:
+      enable: false
+
+frame:
+  dictionary:
+    translate:
+      enable: false
+
